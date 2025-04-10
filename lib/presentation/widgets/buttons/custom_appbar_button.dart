@@ -1,3 +1,4 @@
+import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 
 class CustomImageButton extends StatefulWidget {
@@ -15,8 +16,8 @@ class CustomImageButton extends StatefulWidget {
     required this.normalImage,
     required this.pressedImage,
     required this.disabledImage,
-    this.height = 40,
-    this.width = 40,
+    this.height = 38,
+    this.width = 38,
     this.isEnabled = true,
   });
 
@@ -26,6 +27,7 @@ class CustomImageButton extends StatefulWidget {
 
 class _CustomImageButtonState extends State<CustomImageButton> {
   bool _isPressed = false;
+  late AnimationController controller;
 
   @override
   Widget build(BuildContext context) {
@@ -36,18 +38,29 @@ class _CustomImageButtonState extends State<CustomImageButton> {
     return Padding(
       padding: const EdgeInsets.all(4.0),
       child: GestureDetector(
-        onTapDown:
-            widget.isEnabled ? (_) => setState(() => _isPressed = true) : null,
+        onTapDown: widget.isEnabled
+            ? (_) => setState(() {
+                  _isPressed = true;
+                  controller.reset();
+                  controller.forward();
+                })
+            : null,
         onTapUp:
             widget.isEnabled ? (_) => setState(() => _isPressed = false) : null,
         onTapCancel:
             widget.isEnabled ? () => setState(() => _isPressed = false) : null,
         onTap: widget.isEnabled ? widget.onPressed : null,
-        child: Image(
-          image: currentImage,
-          fit: BoxFit.cover,
-          height: widget.height,
-          width: widget.width,
+        child: Pulse(
+          controller: (animationCtrl) => controller = animationCtrl,
+          duration: const Duration(milliseconds: 500),
+          to: 1.2,
+          manualTrigger: true,
+          child: Image(
+            image: currentImage,
+            fit: BoxFit.cover,
+            height: widget.height,
+            width: widget.width,
+          ),
         ),
       ),
     );

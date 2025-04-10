@@ -23,9 +23,10 @@ class MyApp extends StatelessWidget {
           useMaterial3: true,
         ),
         home: Scaffold(
+          resizeToAvoidBottomInset: false,
           extendBodyBehindAppBar: true,
           appBar: const PreferredSize(
-              preferredSize: Size.fromHeight(200),
+              preferredSize: Size.fromHeight(185),
               child: SafeArea(child: AppHeader())),
           body: Container(
             width: double.infinity,

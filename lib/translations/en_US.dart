@@ -29,7 +29,7 @@ final Map<String, String> enUS = {
   'average': "Average",
   'probabilities': "Probabilities",
   'results': "Simulation Results",
-  'simulations': "simulations",
+  'simulations': "Simulations",
   'mushroom_level': "Level",
   'simulating': "Simulating...",
   'required_fields': "All fields are mandatory",
