@@ -8,6 +8,7 @@ class AppHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SlideInDown(
+      duration: const Duration(milliseconds: 1000),
       child: const SizedBox(
           height: 175,
           child: Stack(

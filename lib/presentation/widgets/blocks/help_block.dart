@@ -142,7 +142,7 @@ class HelpBlock extends StatelessWidget {
         Text('help_text_5'.tr,
             style: const TextStyle(fontFamily: "poetsenone", fontSize: 14)),
         const SizedBox(height: 10),
-        const Text("hestingames@gmail.com",
+        const Text("impsimulator@omv88.dev",
             style: TextStyle(fontFamily: "poetsenone", fontSize: 14)),
         const SizedBox(height: 10),
         Text('help_text_6'.tr,

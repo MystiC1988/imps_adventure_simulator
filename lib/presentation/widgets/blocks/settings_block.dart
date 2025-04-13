@@ -58,7 +58,7 @@ class _SettingsBlockState extends State<SettingsBlock> {
                   ),
                 )
               : const SizedBox(),
-          const SizedBox(height: 20),
+          _sliderValue == 4 ? const SizedBox(height: 20) : const SizedBox(),
           const Image(
             image: AssetImage('assets/images/separator.png'),
           ),

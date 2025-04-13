@@ -60,7 +60,7 @@ class _CustomTextButtonState extends State<CustomTextButton> {
           children: [
             Image(
               image: currentImage,
-              fit: BoxFit.contain,
+              fit: BoxFit.fill,
               height: widget.height,
               width: widget.width,
             ),

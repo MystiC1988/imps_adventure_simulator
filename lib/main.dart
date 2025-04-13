@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/route_manager.dart';
 import 'package:imps_adventure_simulator/presentation/screens/home_screen.dart';
-import 'package:imps_adventure_simulator/presentation/widgets/header/app_header.dart';
+import 'package:imps_adventure_simulator/presentation/screens/main_app.dart';
+import 'package:imps_adventure_simulator/presentation/screens/splash_screen.dart';
 import 'package:imps_adventure_simulator/translations/translations.dart';
 
 void main() {
@@ -13,30 +14,29 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
-        debugShowCheckedModeBanner: false,
-        translations: Messages(), // Tus traducciones
-        locale: Get.deviceLocale, // Idioma del dispositivo
-        fallbackLocale: const Locale('en', 'US'), //
-        title: 'Imps Adventure Simulator',
-        theme: ThemeData(
-          colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-          useMaterial3: true,
+      debugShowCheckedModeBanner: false,
+      translations: Messages(),
+      locale: Get.deviceLocale,
+      fallbackLocale: const Locale('en', 'US'),
+      defaultTransition: Transition.fadeIn,
+      title: 'Imps Adventure Simulator',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        useMaterial3: true,
+      ),
+      initialRoute: '/splash',
+      getPages: [
+        GetPage(
+          name: '/splash',
+          page: () => const SplashScreen(),
         ),
-        home: Scaffold(
-          resizeToAvoidBottomInset: false,
-          extendBodyBehindAppBar: true,
-          appBar: const PreferredSize(
-              preferredSize: Size.fromHeight(185),
-              child: SafeArea(child: AppHeader())),
-          body: Container(
-            width: double.infinity,
-            height: double.infinity,
-            decoration: const BoxDecoration(
-              image: DecorationImage(
-                  image: AssetImage('assets/images/bg.jpg'), fit: BoxFit.cover),
-            ),
-            child: const HomeScreen(),
-          ),
-        ));
+        GetPage(
+          name: '/home',
+          transition: Transition.fadeIn,
+          transitionDuration: const Duration(milliseconds: 1000),
+          page: () => const HomeScreen(),
+        ),
+      ],
+    );
   }
 }
