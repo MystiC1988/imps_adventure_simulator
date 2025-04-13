@@ -1,3 +1,4 @@
+import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:imps_adventure_simulator/presentation/screens/home_screen.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/header/app_header.dart';
@@ -25,7 +26,17 @@ class MainApp extends StatelessWidget {
             image: DecorationImage(
                 image: AssetImage('assets/images/bg.jpg'), fit: BoxFit.cover),
           ),
-          child: child),
+          child: Padding(
+              padding: const EdgeInsets.only(top: 82),
+              child: SingleChildScrollView(
+                  physics: const AlwaysScrollableScrollPhysics(),
+                  child: Padding(
+                      padding:
+                          const EdgeInsets.only(top: 160, left: 20, right: 20),
+                      child: FadeInUp(
+                        duration: const Duration(milliseconds: 1000),
+                        child: child,
+                      ))))),
     );
   }
 }

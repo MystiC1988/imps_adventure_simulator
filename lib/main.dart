@@ -1,11 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:get/route_manager.dart';
+import 'package:get/get.dart';
+import 'package:imps_adventure_simulator/presentation/screens/donate_screen.dart';
+import 'package:imps_adventure_simulator/presentation/screens/help_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/home_screen.dart';
-import 'package:imps_adventure_simulator/presentation/screens/main_app.dart';
+import 'package:imps_adventure_simulator/presentation/screens/settings_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/splash_screen.dart';
+import 'package:imps_adventure_simulator/presentation/services/app_service.dart';
 import 'package:imps_adventure_simulator/translations/translations.dart';
 
 void main() {
+  Get.put(AppService());
   runApp(const MyApp());
 }
 
@@ -33,8 +37,26 @@ class MyApp extends StatelessWidget {
         GetPage(
           name: '/home',
           transition: Transition.fadeIn,
-          transitionDuration: const Duration(milliseconds: 1000),
+          transitionDuration: const Duration(milliseconds: 800),
           page: () => const HomeScreen(),
+        ),
+        GetPage(
+          name: '/settings',
+          transition: Transition.fadeIn,
+          transitionDuration: const Duration(milliseconds: 500),
+          page: () => const SettingsScreen(),
+        ),
+        GetPage(
+          name: '/help',
+          transition: Transition.fadeIn,
+          transitionDuration: const Duration(milliseconds: 500),
+          page: () => const HelpScreen(),
+        ),
+        GetPage(
+          name: '/donate',
+          transition: Transition.fadeIn,
+          transitionDuration: const Duration(milliseconds: 500),
+          page: () => const DonateScreen(),
         ),
       ],
     );

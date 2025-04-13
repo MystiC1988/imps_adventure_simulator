@@ -8,6 +8,7 @@ enum KioskType {
 class BoxKiosk extends StatelessWidget {
   final String title;
   final KioskType type;
+  final double height;
   final double bodyPadding;
   final List<Widget> body;
   const BoxKiosk({
@@ -16,6 +17,7 @@ class BoxKiosk extends StatelessWidget {
     required this.body,
     this.type = KioskType.red,
     this.bodyPadding = 20,
+    required this.height,
   });
 
   @override
@@ -23,17 +25,24 @@ class BoxKiosk extends StatelessWidget {
     return SingleChildScrollView(
       child: Column(children: [
         Container(
-          constraints: const BoxConstraints(minHeight: 300),
+          constraints: const BoxConstraints(minHeight: 320),
+          height: height,
           width: double.infinity,
-          decoration: const BoxDecoration(
+          decoration: BoxDecoration(
             image: DecorationImage(
-                image: AssetImage('assets/images/kiosco.png'),
+                image: (type == KioskType.red)
+                    ? const AssetImage('assets/images/kiosco.png')
+                    : const AssetImage('assets/images/kiosco2.png'),
                 fit: BoxFit.fill),
           ),
           child: Column(
             children: [
               Padding(
-                padding: const EdgeInsets.only(top: 70, left: 12, right: 12),
+                padding: const EdgeInsets.only(
+                  top: 70,
+                  left: 12,
+                  right: 12,
+                ),
                 child: Text(
                   title.toUpperCase(),
                   textAlign: TextAlign.center,

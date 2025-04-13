@@ -143,12 +143,19 @@ class HelpBlock extends StatelessWidget {
             style: const TextStyle(fontFamily: "poetsenone", fontSize: 14)),
         const SizedBox(height: 10),
         const Text("impsimulator@omv88.dev",
-            style: TextStyle(fontFamily: "poetsenone", fontSize: 14)),
+            style: TextStyle(
+                fontFamily: "poetsenone",
+                fontSize: 16,
+                color: Color.fromARGB(255, 128, 11, 0))),
         const SizedBox(height: 10),
         Text('help_text_6'.tr,
             style: const TextStyle(fontFamily: "poetsenone", fontSize: 14)),
         const SizedBox(height: 10),
-        CustomTextButton(onPressed: () {}, text: "Donations")
+        CustomTextButton(
+            onPressed: () {
+              Get.toNamed('/donate');
+            },
+            text: "Donations")
       ],
       footer: const [],
       bodyPadding: 30,

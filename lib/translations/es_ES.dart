@@ -63,7 +63,7 @@ final Map<String, String> esES = {
   'donate': "Donaciones",
   'donate_text1': "¡Cualquier ayuda es buena!",
   'donate_text2':
-      "Somos un pequeño grupo de desarrolladores que busca ayudar a la comunidad de Idle Heroes con herramientas útiles para un mejor desempeño en el juego. Si aprecias nuestro trabajo y quieres ayudar para seguir mejorando esta aplicación y desarrollar nuevas en el futuro, puedes ayudarnos a crecer por cualquiera de las siguientes vías:",
+      "¡Hola! Soy un desarrollador y jugador apasionado de Idle Heroes que ha creado esta app para ayudarte a dominar el evento. Si te gusta mi trabajo y quieres que siga mejorando esta aplicación (¡y creando otras igual de geniales!), puedes apoyarme de varias maneras. ¡Tu apoyo realmente marca la diferencia! 😊",
   'parameters': "Parámetros:",
   'save': "Guardar",
   'configs': "Ajustes",
@@ -118,13 +118,15 @@ final Map<String, String> esES = {
   'email_chooser': "Selecciona un cliente de correo:",
   'activeTarot': "Tarjeta de tarot activa",
   'noActiveTarot': "Ninguna tarjeta activa",
+  'coffe_here': "Café Aqui ☕ !",
+  'buy_coffee': "Comprar Café",
   'obtainedCards': "Total de tarjeta obtenidas",
   'activeCardsHelp':
       "Tarjeta activa: Permite especificar si tienes una tarjeta del tarot activa en el momento de realizar la simulación.",
   'paypal': "Donación con PayPal",
   'giftcard': "Tarjeta de Regalo de Google Play",
   'giftcard_hint':
-      "Puedes ayudarnos a seguir creciendo enviándonos el código de una tarjeta de regalo de Google Play a nuestra dirección de correo electrónico.",
+      "Puedes ayudarme a seguir mejorándo la APP y a crear muchas más increíbles simplemente invitándome a un café ☕. ¡Tu apoyo hace la diferencia!",
   'shared_title':
       "*Prueba este emulador genial para el evento Imp's Adventure del Idle Heroes.*",
   'shared_via': "Compartir en:",
@@ -133,4 +135,8 @@ final Map<String, String> esES = {
   'rate_yes': "¡Si Quiero!",
   'rate_late': "Despues",
   'rate_never': "No quiero",
+  'collaborate_title': "Colaborar 💪!",
+  'collaborate':
+      "Si eres desarrollador o diseñador y te gustaría sumarte a este proyecto (¡o ayudarme con otras ideas geniales que tengo en mente!), ¡escríbeme! Me encantaría colaborar contigo y crear cosas increíbles juntos. Contáctame a este email 📧",
+  'collaborate_email': "Enviame un email",
 };

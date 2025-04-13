@@ -63,7 +63,7 @@ final Map<String, String> enUS = {
   'donate': "Donations",
   'donate_text1': "Any help is good!",
   'donate_text2':
-      "We are a small group of developers and players of Idle Heroes that seeks to contribute to the community with useful tools for a better performance in the game. If you appreciate our work and want to help us continue to improve this application and develop more tools in the future, you can contribute in any of the following ways:",
+      "Hey there! I'm a passionate Idle Heroes player and developer who created this app to help you rock the event. If you enjoy my work and want me to keep improving this app (and build more awesome tools!), you can support me in several ways. Your support truly makes a difference! 😊",
   'parameters': "Parameters:",
   'save': "Save",
   'configs': "Settings",
@@ -116,6 +116,8 @@ final Map<String, String> enUS = {
   'donate_subject': "Google Play Gift Card Donation",
   'donate_paypal_subject': "I want to make a donation",
   'email_chooser': "Choose an Email client:",
+  'coffe_here': "Coffee here ☕ !",
+  'buy_coffee': "Buy a coffee",
   'activeTarot': "Active tarot card",
   'noActiveTarot': "No active card",
   'obtainedCards': "Total obtained cards",
@@ -124,7 +126,7 @@ final Map<String, String> enUS = {
   'paypal': "PayPal Donation",
   'giftcard': "Google Play Gift Card",
   'giftcard_hint':
-      "You can help us continue growing by sending us Google Play Gift Card code to our email address.",
+      "You can help me keep improving it—and build even more awesome ones—just by buying me a coffee ☕. Your support truly makes a difference!",
   'shared_title':
       "*Try this amazing simulator for Imp's Adventure Idle Heroes event.*",
   'shared_via': "Share in:",
@@ -133,4 +135,8 @@ final Map<String, String> enUS = {
   'rate_yes': "Yes, I want!",
   'rate_late': "Maybe Later",
   'rate_never': "No, thanks",
+  'collaborate_title': "Collaborate 💪!",
+  'collaborate':
+      "If you're a developer or designer and would like to join this project (or help me with other cool ideas I have in mind!), shoot me a message! I'd love to collaborate with you and create awesome stuff together.",
+  'collaborate_email': "Send me an email",
 };

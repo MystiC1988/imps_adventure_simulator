@@ -17,12 +17,12 @@ class SplashScreen extends StatelessWidget {
     );
 
     return Scaffold(
-      backgroundColor: const Color(0xFF181A1B),
+      backgroundColor: const Color(0xff301410),
       body: SafeArea(
         child: Container(
           width: double.infinity,
           height: double.infinity,
-          color: const Color(0xFF181A1B),
+          color: const Color(0xFF301410),
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.center,
@@ -37,7 +37,7 @@ class SplashScreen extends StatelessWidget {
                       height:
                           180, // Ajusta este valor según el tamaño que necesites
                       child: RiveAnimation.asset(
-                        'assets/animations/signature.riv',
+                        'assets/animations/firma_brown.riv',
                         fit: BoxFit
                             .contain, // 'contain' suele funcionar mejor que 'cover' para animaciones Rive
                         alignment: Alignment.center,
