@@ -6,6 +6,7 @@ import 'package:imps_adventure_simulator/models/enums/strategy_enum.dart';
 import 'package:imps_adventure_simulator/presentation/controllers/app_controller.dart';
 import 'package:imps_adventure_simulator/presentation/controllers/config_controller.dart';
 import 'package:imps_adventure_simulator/presentation/controllers/game_controller.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/parameters_controller.dart';
 import 'package:imps_adventure_simulator/presentation/utils/snackbars_utils.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/containers/box_standard.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/buttons/custom_text_button.dart';
@@ -24,6 +25,7 @@ class SimulationParametersBlock extends StatefulWidget {
 
 class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
   int selectedCard = 0;
+  ParametersController parametersController = Get.find<ParametersController>();
 
   //FocusNodes
   FocusNode normalDiceFN = FocusNode();
@@ -110,13 +112,16 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
   }
 
   void setDefaultValues() {
-    normalDiceController.text = '78';
-    lickyDiceController.text = '0';
-    positionController.text = '0';
-    startsController.text = '0';
-    mushrron4Controller.text = '1';
-    mushrron11Controller.text = '1';
-    mushrron18Controller.text = '1';
+    ParametersController parametersController =
+        Get.find<ParametersController>();
+    normalDiceController.text = '${parametersController.normalDices.value}';
+    lickyDiceController.text = '${parametersController.luckyDices.value}';
+    positionController.text = '${parametersController.position.value}';
+    startsController.text = '${parametersController.stars.value}';
+    mushrron4Controller.text = '${parametersController.mushroomOne.value}';
+    mushrron11Controller.text = '${parametersController.mushroomTwo.value}';
+    mushrron18Controller.text = '${parametersController.mushroomThree.value}';
+    selectedCard = parametersController.activeTarot.value;
   }
 
   void addListeners() {
@@ -165,6 +170,7 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
     final value = int.tryParse(positionController.text) ?? 0;
     if (value < 0 || value > 20) {
       positionController.text = '20';
+      parametersController.setPosition(20);
       SnackbarsUtils.showErrorSnackbar(
           'position_validation_error'.tr, 'position_validation'.tr);
     }
@@ -174,6 +180,7 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
     final value = int.tryParse(mushrron4Controller.text) ?? 0;
     if (value < 1 || value > 3) {
       mushrron4Controller.text = '3';
+      parametersController.setMushroomOne(3);
       SnackbarsUtils.showErrorSnackbar(
           'mushroom_field_validation_error'.tr, 'mushroom_field_validation'.tr);
     }
@@ -183,6 +190,7 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
     final value = int.tryParse(mushrron11Controller.text) ?? 0;
     if (value < 1 || value > 3) {
       mushrron11Controller.text = '3';
+      parametersController.setMushroomTwo(3);
       SnackbarsUtils.showErrorSnackbar(
           'mushroom_field_validation_error'.tr, 'mushroom_field_validation'.tr);
     }
@@ -192,6 +200,7 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
     final value = int.tryParse(mushrron18Controller.text) ?? 0;
     if (value < 0 || value > 3) {
       mushrron18Controller.text = '3';
+      parametersController.setMushroomThree(3);
       SnackbarsUtils.showErrorSnackbar(
           'mushroom_field_validation_error'.tr, 'mushroom_field_validation'.tr);
     }
@@ -256,7 +265,6 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
         setState(() {
           isEnabled = true;
         });
-        print("Stop simulation");
         gameController.cancelSimulation();
         appController.showResultsBlock();
       },
@@ -279,7 +287,6 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
         validateMushroom4();
         validateMushroom11();
         validateMushroom18();
-        print("Start simulation");
         appController.hideInformationBlock();
         appController.showResultsBlock();
         gameController.simulate(
@@ -334,6 +341,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               textAlign: TextAlign.right,
               focusNode: normalDiceFN,
+              onChanged: (value) =>
+                  parametersController.setNormalDices(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -377,6 +386,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               textAlign: TextAlign.right,
               focusNode: lickyDiceFN,
+              onChanged: (value) =>
+                  parametersController.setLuckyDices(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -424,6 +435,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   ? 'position_validation'.tr
                   : null,
               focusNode: positionFN,
+              onChanged: (value) =>
+                  parametersController.setPosition(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -467,6 +480,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               textAlign: TextAlign.right,
               focusNode: startsFN,
+              onChanged: (value) =>
+                  parametersController.setStars(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -510,6 +525,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               textAlign: TextAlign.right,
               focusNode: mushrron4FN,
+              onChanged: (value) =>
+                  parametersController.setMushroomOne(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -552,6 +569,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               textAlign: TextAlign.right,
               focusNode: mushrron11FN,
+              onChanged: (value) =>
+                  parametersController.setMushroomTwo(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -594,6 +613,8 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
               inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               textAlign: TextAlign.right,
               focusNode: mushrron18FN,
+              onChanged: (value) => parametersController
+                  .setMushroomThree(int.tryParse(value) ?? 0),
               style: const TextStyle(
                   color: Colors.black,
                   fontSize: 15,
@@ -637,6 +658,7 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
           onChanged: (value) {
             setState(() {
               selectedCard = value!;
+              parametersController.setActiveTarot(value);
             });
           },
           items: [

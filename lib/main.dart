@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:imps_adventure_simulator/presentation/controllers/config_controller.dart';
 import 'package:imps_adventure_simulator/presentation/controllers/game_controller.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/parameters_controller.dart';
 import 'package:imps_adventure_simulator/presentation/screens/donate_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/help_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/home_screen.dart';
@@ -14,6 +15,7 @@ void main() {
   Get.put(AppController());
   Get.put(ConfigController());
   Get.put(GameController());
+  Get.put(ParametersController());
   runApp(const ImpsSimulatorApp());
 }
 

@@ -7,6 +7,7 @@ class ConfigController extends GetxController {
   final RxBool useOptimizeLuckyCardStrategy = true.obs;
   final RxBool useSafeForKarmaStrategy = false.obs;
 
+
   setSimulationsNumber(int value) {
     simulationsNumber.value = value;
   }
