@@ -35,6 +35,7 @@ final Map<String, String> esES = {
   'required_fields': "Todos los campos son obligatorios",
   'mushroom_field_validation':
       "El nivel de la casilla del Hongo debe estar entre 1 y 3",
+  'mushroom_field_validation_error': "Error de validación del hongo",
   'strategies': "Estrategias",
   'active_strategies': "Estrategias Activas",
   'pass_strategies': "Estrategias Pasivas",
@@ -59,6 +60,7 @@ final Map<String, String> esES = {
   'pass_strategy_end_get_dices_hint':
       "Cuando no tienes más dados normales y aun tienes dados de la suerte se intentarán optimizar para obtener más dados. Si no es posible se usará el número 6.",
   'position_validation': "La posición debe estar entre 0 and 20",
+  'position_validation_error': "Error de validación de posición",
   'help': "Ayuda",
   'donate': "Donaciones",
   'donate_text1': "¡Cualquier ayuda es buena!",
@@ -67,7 +69,8 @@ final Map<String, String> esES = {
   'parameters': "Parámetros:",
   'save': "Guardar",
   'configs': "Ajustes",
-  'configs_saved': "Ajustes guardados correctamente.",
+  'configs_saved': "Ajustes guardados.",
+  'configs_saved_text': "Todos los ajustes se han guardado correctamente.",
   'configs_alert':
       "1 000 000 de simulaciones puede ser muy agresivo para su teléfono, tenga cuidado.",
   'config_text':
@@ -139,4 +142,7 @@ final Map<String, String> esES = {
   'collaborate':
       "Si eres desarrollador o diseñador y te gustaría sumarte a este proyecto (¡o ayudarme con otras ideas geniales que tengo en mente!), ¡escríbeme! Me encantaría colaborar contigo y crear cosas increíbles juntos. Contáctame a este email 📧",
   'collaborate_email': "Enviame un email",
+  'simulation_completed': "Simulación terminada",
+  'simulation_completed_text':
+      "La simulación ha terminado. Puedes ver los resultados en la sección Resultados.",
 };

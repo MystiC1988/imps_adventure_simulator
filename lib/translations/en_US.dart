@@ -35,6 +35,7 @@ final Map<String, String> enUS = {
   'required_fields': "All fields are mandatory",
   'mushroom_field_validation':
       "The level of the Mushroom Hut must be between 1 and 3",
+  'mushroom_field_validation_error': "Mushroom level validation error",
   'strategies': "Strategies",
   'active_strategies': "Active strategies",
   'pass_strategies': "Passive strategies",
@@ -59,6 +60,7 @@ final Map<String, String> enUS = {
   'pass_strategy_end_get_dices_hint':
       "When you don't have more normal dice and you still have lucky dice, they will try to optimize to obtain more dice. If not possible, number 6 will be used.",
   'position_validation': "Position must be between 0 and 20",
+  'position_validation_error': "Position validation error",
   'help': "Help",
   'donate': "Donations",
   'donate_text1': "Any help is good!",
@@ -67,7 +69,8 @@ final Map<String, String> enUS = {
   'parameters': "Parameters:",
   'save': "Save",
   'configs': "Settings",
-  'configs_saved': "Settings saved correctly.",
+  'configs_saved': "Settings saved.",
+  'configs_saved_text': "All Settings are saved correctly.",
   'configs_alert':
       "1,000,000 simulations can be very aggressive to your phone, be careful.",
   'config_text':
@@ -139,4 +142,7 @@ final Map<String, String> enUS = {
   'collaborate':
       "If you're a developer or designer and would like to join this project (or help me with other cool ideas I have in mind!), shoot me a message! I'd love to collaborate with you and create awesome stuff together.",
   'collaborate_email': "Send me an email",
+  'simulation_completed': "Simulation ended",
+  'simulation_completed_text':
+      "The simulation has been ended. You can see the results in the Results section.",
 };

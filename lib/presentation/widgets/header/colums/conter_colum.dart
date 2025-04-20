@@ -1,7 +1,7 @@
 import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:imps_adventure_simulator/presentation/services/app_service.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/app_controller.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/header/buttons/home_btn.dart';
 
 class CenterColumn extends StatelessWidget {
@@ -9,7 +9,7 @@ class CenterColumn extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final controller = Get.find<AppService>();
+    final controller = Get.find<AppController>();
     return Column(children: [
       Expanded(
         child: Stack(

@@ -7,6 +7,7 @@ class BoxStandard extends StatelessWidget {
   final bool compactFooter;
   final List<Widget> body;
   final List<Widget> footer;
+  final bool animateTitle;
   const BoxStandard({
     super.key,
     required this.title,
@@ -14,6 +15,7 @@ class BoxStandard extends StatelessWidget {
     required this.footer,
     this.compactFooter = false,
     this.bodyPadding = 20,
+    this.animateTitle = false,
   });
 
   @override
@@ -32,15 +34,30 @@ class BoxStandard extends StatelessWidget {
             ),
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 30, vertical: 8),
-              child: Text(
-                title.toUpperCase(),
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontFamily: 'poetsenone',
-                  color: Colors.white,
-                  fontSize: 18,
-                ),
-              ),
+              child: animateTitle
+                  ? Pulse(
+                      infinite: true,
+                      duration: const Duration(milliseconds: 3000),
+                      to: 1.05,
+                      child: Text(
+                        title.toUpperCase(),
+                        textAlign: TextAlign.center,
+                        style: const TextStyle(
+                          fontFamily: 'poetsenone',
+                          color: Colors.white,
+                          fontSize: 18,
+                        ),
+                      ),
+                    )
+                  : Text(
+                      title.toUpperCase(),
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                        fontFamily: 'poetsenone',
+                        color: Colors.white,
+                        fontSize: 18,
+                      ),
+                    ),
             ),
           ),
           Container(

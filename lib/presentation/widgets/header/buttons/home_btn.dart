@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:imps_adventure_simulator/presentation/services/app_service.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/app_controller.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/buttons/custom_appbar_button.dart';
 
 class HomeBton extends StatelessWidget {
@@ -10,7 +10,7 @@ class HomeBton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final controller = Get.find<AppService>();
+    final controller = Get.find<AppController>();
     return CustomImageButton(
         height: 55,
         width: 55,

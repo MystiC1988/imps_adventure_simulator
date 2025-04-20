@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 class CustomTextButton extends StatefulWidget {
   final VoidCallback onPressed;
   final String text;
+  final Color textColor;
   final TextStyle? textStyle;
   final AssetImage normalImage;
   final AssetImage pressedImage;
@@ -22,6 +23,7 @@ class CustomTextButton extends StatefulWidget {
     this.textStyle,
     this.height = 40,
     this.width = 200,
+    this.textColor = const Color.fromARGB(255, 32, 32, 32),
     this.isEnabled = true,
     this.textPadding = const EdgeInsets.symmetric(horizontal: 12),
   });
@@ -39,8 +41,8 @@ class _CustomTextButtonState extends State<CustomTextButton> {
         ? (_isPressed ? widget.pressedImage : widget.normalImage)
         : widget.disabledImage;
 
-    const defaultTextStyle = TextStyle(
-      color: Color.fromARGB(255, 32, 32, 32),
+    var defaultTextStyle = TextStyle(
+      color: widget.textColor,
       fontSize: 14,
       fontFamily: 'poetsenone',
     );

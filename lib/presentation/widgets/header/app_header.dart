@@ -1,7 +1,7 @@
 import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:imps_adventure_simulator/presentation/services/app_service.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/app_controller.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/header/colums/conter_colum.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/header/colums/left_colum.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/header/colums/right_colum.dart';
@@ -11,7 +11,7 @@ class AppHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final controller = Get.find<AppService>();
+    final controller = Get.find<AppController>();
     return SlideInDown(
       animate: controller.animateHeader.value,
       from: (controller.animateHeader.value) ? 100 : 0,

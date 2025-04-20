@@ -1,27 +1,27 @@
 import 'package:flutter/material.dart';
 
-class CustomTextField extends StatelessWidget {
+class TextFieldDecorator extends StatelessWidget {
   final double width;
   final double height;
+  final TextFormField textField;
   final AssetImage backgroundImage;
-  final String hintText;
   final TextEditingController? controller;
   final TextStyle? textStyle;
   final TextStyle? hintStyle;
-  final EdgeInsetsGeometry contentPadding; 
+  final EdgeInsetsGeometry contentPadding;
 
-  const CustomTextField({
+  const TextFieldDecorator({
     super.key,
     required this.width,
     required this.height,
     required this.backgroundImage,
-    this.hintText = '',
     this.controller,
     this.textStyle,
     this.hintStyle,
     // Ajusta el padding según el diseño de la imagen (por ejemplo, para no tapar el dado)
     this.contentPadding =
         const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+    required this.textField,
   });
 
   @override
@@ -37,21 +37,9 @@ class CustomTextField extends StatelessWidget {
         ),
       ),
       // Se coloca el TextField sobre la imagen
-      child: TextField(
-        textAlign: TextAlign.right,
-        controller: controller,
-        style: textStyle ??
-            const TextStyle(
-                color: Colors.black, fontSize: 15, fontWeight: FontWeight.bold),
-        decoration: InputDecoration(
-          hintText: hintText,
-          hintStyle: hintStyle ??
-              const TextStyle(color: Colors.black, fontWeight: FontWeight.bold),
-          border:
-              InputBorder.none, // Eliminamos el borde para integrarlo al diseño
-          contentPadding: contentPadding,
-        ),
-      ),
+      child: Padding(
+          padding: const EdgeInsets.only(right: 5, bottom: 3),
+          child: textField),
     );
   }
 }

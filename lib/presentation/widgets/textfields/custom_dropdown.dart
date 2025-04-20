@@ -7,6 +7,7 @@ class CustomDropdown<T> extends StatelessWidget {
   final String hintText;
   final ImageProvider backgroundImage;
   final double width;
+  final bool enabled;
   final double height;
 
   const CustomDropdown({
@@ -16,6 +17,7 @@ class CustomDropdown<T> extends StatelessWidget {
     required this.onChanged,
     required this.hintText,
     required this.backgroundImage,
+    this.enabled = true,
     this.width = 115,
     this.height = 40,
   });
@@ -50,7 +52,7 @@ class CustomDropdown<T> extends StatelessWidget {
                 fontSize: 20,
                 fontFamily: 'poetsenone'),
             items: items,
-            onChanged: onChanged,
+            onChanged: enabled ? onChanged : null,
           ),
         ),
       ),

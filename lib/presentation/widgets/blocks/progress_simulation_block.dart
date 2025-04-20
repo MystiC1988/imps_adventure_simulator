@@ -1,5 +1,7 @@
+import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/game_controller.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/containers/box_standard.dart';
 
 class ProgressSimulationBlock extends StatelessWidget {
@@ -9,18 +11,31 @@ class ProgressSimulationBlock extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return BoxStandard(
-        title: "simulating_label".tr,
-        body: const [
-          CircularProgressIndicator(),
-          SizedBox(height: 10),
-          LinearProgressIndicator(
-            value: 0.01,
-          ),
-          SizedBox(height: 10),
-          Text("1 of 100000", style: TextStyle(fontFamily: "poetsenone"))
-        ],
-        footer: const [],
-        compactFooter: true);
+    final GameController gameController = Get.find<GameController>();
+    return Pulse(
+      infinite: true,
+      to: 1.05,
+      child: BoxStandard(
+          title: "simulating_label".tr,
+          body: [
+            const CircularProgressIndicator(
+              color: Color.fromARGB(255, 157, 19, 9),
+            ),
+            const SizedBox(height: 10),
+            Obx(() => LinearProgressIndicator(
+                  borderRadius: BorderRadius.circular(10),
+                  color: const Color.fromARGB(255, 157, 19, 9),
+                  minHeight: 10,
+                  semanticsLabel: "Progress",
+                  value: gameController.percent.value / 100,
+                )),
+            const SizedBox(height: 10),
+            Obx(() => Text(
+                "${gameController.completedSimulations.value} of ${gameController.simulations.value} ${"simulations".tr} (${gameController.percent.value}%)",
+                style: const TextStyle(fontFamily: "poetsenone")))
+          ],
+          footer: const [],
+          compactFooter: true),
+    );
   }
 }

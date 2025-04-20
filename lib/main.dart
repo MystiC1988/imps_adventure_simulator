@@ -1,20 +1,24 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/config_controller.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/game_controller.dart';
 import 'package:imps_adventure_simulator/presentation/screens/donate_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/help_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/home_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/settings_screen.dart';
 import 'package:imps_adventure_simulator/presentation/screens/splash_screen.dart';
-import 'package:imps_adventure_simulator/presentation/services/app_service.dart';
+import 'package:imps_adventure_simulator/presentation/controllers/app_controller.dart';
 import 'package:imps_adventure_simulator/translations/translations.dart';
 
 void main() {
-  Get.put(AppService());
-  runApp(const MyApp());
+  Get.put(AppController());
+  Get.put(ConfigController());
+  Get.put(GameController());
+  runApp(const ImpsSimulatorApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class ImpsSimulatorApp extends StatelessWidget {
+  const ImpsSimulatorApp({super.key});
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
