@@ -6,9 +6,9 @@ class ParametersController extends GetxController {
   RxInt luckyDices = 0.obs;
   RxInt position = 0.obs;
   RxInt stars = 0.obs;
-  RxInt mushroomOne = 0.obs;
-  RxInt mushroomTwo = 0.obs;
-  RxInt mushroomThree = 0.obs;
+  RxInt mushroomOne = 1.obs;
+  RxInt mushroomTwo = 1.obs;
+  RxInt mushroomThree = 1.obs;
   RxInt activeTarot = 0.obs;
 
   void setNormalDices(int value) {
@@ -47,7 +47,7 @@ class ParametersController extends GetxController {
   void onInit() {
     super.onInit();
     loadData();
-    
+
     ever(normalDices, (_) => saveData());
     ever(luckyDices, (_) => saveData());
     ever(position, (_) => saveData());
@@ -58,9 +58,22 @@ class ParametersController extends GetxController {
     ever(activeTarot, (_) => saveData());
   }
 
+  void setDefaultValues() {
+    normalDices.value = 78;
+    luckyDices.value = 0;
+    position.value = 0;
+    stars.value = 0;
+    mushroomOne.value = 1;
+    mushroomTwo.value = 1;
+    mushroomThree.value = 1;
+    activeTarot.value = 0;
+
+    saveData();
+  }
+
   Future<void> loadData() async {
     final prefs = await SharedPreferences.getInstance();
-    
+
     normalDices.value = prefs.getInt('normalDices') ?? 78;
     luckyDices.value = prefs.getInt('luckyDices') ?? 0;
     position.value = prefs.getInt('position') ?? 0;
@@ -73,7 +86,7 @@ class ParametersController extends GetxController {
 
   Future<void> saveData() async {
     final prefs = await SharedPreferences.getInstance();
-    
+
     await prefs.setInt('normalDices', normalDices.value);
     await prefs.setInt('luckyDices', luckyDices.value);
     await prefs.setInt('position', position.value);
@@ -83,7 +96,4 @@ class ParametersController extends GetxController {
     await prefs.setInt('mushroomThree', mushroomThree.value);
     await prefs.setInt('activeTarot', activeTarot.value);
   }
-
 }
-
-

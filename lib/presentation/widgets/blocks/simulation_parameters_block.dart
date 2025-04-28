@@ -8,6 +8,7 @@ import 'package:imps_adventure_simulator/presentation/controllers/config_control
 import 'package:imps_adventure_simulator/presentation/controllers/game_controller.dart';
 import 'package:imps_adventure_simulator/presentation/controllers/parameters_controller.dart';
 import 'package:imps_adventure_simulator/presentation/utils/snackbars_utils.dart';
+import 'package:imps_adventure_simulator/presentation/widgets/buttons/custom_icon_button.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/containers/box_standard.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/buttons/custom_text_button.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/textfields/custom_dropdown.dart';
@@ -250,23 +251,86 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
           Obx(() => SizedBox(
               height: 155,
               child: !gameController.isSimulating.value
-                  ? _getSimulateBtn(
-                      appController, gameController, configController)
-                  : _getCancelBtn(gameController, appController)))
+                  ? Row(
+                      children: [
+                        _getSimulateBtn(
+                            appController, gameController, configController),
+                        const SizedBox(width: 10),
+                        _getRefreshBtn()
+                      ],
+                    )
+                  : _getCancelBtn(gameController, appController))),
         ]),
       ),
     );
+  }
+
+  CustomIconButton _getRefreshBtn() {
+    ParametersController parametersController =
+        Get.find<ParametersController>();
+    AppController appController = Get.find<AppController>();
+    return CustomIconButton(
+        onPressed: () {
+          Get.defaultDialog(
+              contentPadding: const EdgeInsets.all(15),
+              title: 'reset_parameters'.tr,
+              middleText: 'reset_parameters_text'.tr,
+              textCancel: 'cancel'.tr,
+              textConfirm: 'confirm'.tr,
+              titleStyle: const TextStyle(
+                  fontFamily: 'poetsenone',
+                  fontSize: 20,
+                  color: Color.fromARGB(255, 157, 19, 9)),
+              middleTextStyle: const TextStyle(
+                  fontFamily: 'poetsenone',
+                  fontSize: 17,
+                  color: Color.fromARGB(255, 82, 24, 20)),
+              buttonColor: const Color.fromARGB(255, 157, 19, 9),
+              onConfirm: () {
+                Get.back();
+                setState(() {
+                  parametersController.setDefaultValues();
+                  setDefaultValues();
+                  appController.showInformationBlock();
+                  appController.hideResultsBlock();
+                });
+              });
+        },
+        width: 40,
+        normalImage:
+            const AssetImage('assets/images/btn_icon_normal_cancel.png'),
+        pressedImage:
+            const AssetImage('assets/images/btn_icon_pressed_cancel.png'),
+        icon: Icons.cancel);
   }
 
   CustomTextButton _getCancelBtn(
       GameController gameController, AppController appController) {
     return CustomTextButton(
       onPressed: () {
-        setState(() {
-          isEnabled = true;
-        });
-        gameController.cancelSimulation();
-        appController.showResultsBlock();
+        Get.defaultDialog(
+            contentPadding: const EdgeInsets.all(15),
+            title: 'stop_simulation_title'.tr,
+            middleText: 'stop_simulation_text'.tr,
+            textCancel: 'cancel'.tr,
+            textConfirm: 'confirm'.tr,
+            titleStyle: const TextStyle(
+                fontFamily: 'poetsenone',
+                fontSize: 20,
+                color: Color.fromARGB(255, 157, 19, 9)),
+            middleTextStyle: const TextStyle(
+                fontFamily: 'poetsenone',
+                fontSize: 17,
+                color: Color.fromARGB(255, 82, 24, 20)),
+            buttonColor: const Color.fromARGB(255, 157, 19, 9),
+            onConfirm: () {
+              Get.back();
+              setState(() {
+                isEnabled = true;
+              });
+              gameController.cancelSimulation();
+              appController.showResultsBlock();
+            });
       },
       textColor: Colors.white,
       text: 'stop_simulation'.tr,

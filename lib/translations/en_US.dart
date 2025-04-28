@@ -120,7 +120,7 @@ final Map<String, String> enUS = {
   'donate_paypal_subject': "I want to make a donation",
   'email_chooser': "Choose an Email client:",
   'coffe_here': "Coffee here ☕ !",
-  'buy_coffee': "Buy a coffee",
+  'buy_coffee': "Gift a coffee",
   'activeTarot': "Active tarot card",
   'noActiveTarot': "No active card",
   'obtainedCards': "Total obtained cards",
@@ -145,4 +145,10 @@ final Map<String, String> enUS = {
   'simulation_completed': "Simulation ended",
   'simulation_completed_text':
       "The simulation has been ended. You can see the results in the Results section.",
+  'reset_parameters': "Reset Parameters",
+  'reset_parameters_text': "Are you sure you want to reset the parameters?",
+  'confirm': "Confirm",
+  'cancel': "Cancel",
+  'stop_simulation_title': "Stop Simulation",
+  'stop_simulation_text': "Are you sure you want to stop the simulation?",
 };

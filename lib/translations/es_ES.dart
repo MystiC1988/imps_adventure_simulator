@@ -122,7 +122,7 @@ final Map<String, String> esES = {
   'activeTarot': "Tarjeta de tarot activa",
   'noActiveTarot': "Ninguna tarjeta activa",
   'coffe_here': "Café Aqui ☕ !",
-  'buy_coffee': "Comprar Café",
+  'buy_coffee': "Regalar Café",
   'obtainedCards': "Total de tarjeta obtenidas",
   'activeCardsHelp':
       "Tarjeta activa: Permite especificar si tienes una tarjeta del tarot activa en el momento de realizar la simulación.",
@@ -145,4 +145,10 @@ final Map<String, String> esES = {
   'simulation_completed': "Simulación terminada",
   'simulation_completed_text':
       "La simulación ha terminado. Puedes ver los resultados en la sección Resultados.",
+  'reset_parameters': "Reiniciar Parámetros",
+  'reset_parameters_text': "¿Está seguro que desea reiniciar los parámetros?",
+  'cancel': "Cancelar",
+  'confirm': "Confirmar",
+  'stop_simulation_title': "Detener Simulación",
+  'stop_simulation_text': "¿Está seguro que desea detener la simulación?",
 };
