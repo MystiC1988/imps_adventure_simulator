@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:imps_adventure_simulator/presentation/utils/email_utils.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/buttons/custom_text_button.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/containers/box_kiosk.dart';
 
@@ -27,7 +28,11 @@ class CollaborateBlock extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           CustomTextButton(
-              onPressed: () {}, width: 150, text: "collaborate_email".tr)
+              onPressed: () {
+                EmailUtils.sendEmail(subject: 'I want to collaborate');
+              },
+              width: 150,
+              text: "collaborate_email".tr)
         ]);
   }
 }

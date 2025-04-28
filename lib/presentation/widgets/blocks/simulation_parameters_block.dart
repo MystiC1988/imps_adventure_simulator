@@ -271,7 +271,9 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
     AppController appController = Get.find<AppController>();
     return CustomIconButton(
         onPressed: () {
+          if (Get.isDialogOpen ?? false) return;
           Get.defaultDialog(
+              barrierDismissible: false,
               contentPadding: const EdgeInsets.all(15),
               title: 'reset_parameters'.tr,
               middleText: 'reset_parameters_text'.tr,
@@ -301,14 +303,16 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
             const AssetImage('assets/images/btn_icon_normal_cancel.png'),
         pressedImage:
             const AssetImage('assets/images/btn_icon_pressed_cancel.png'),
-        icon: Icons.cancel);
+        icon: Icons.refresh);
   }
 
   CustomTextButton _getCancelBtn(
       GameController gameController, AppController appController) {
     return CustomTextButton(
       onPressed: () {
+        if (Get.isDialogOpen ?? false) return;
         Get.defaultDialog(
+            barrierDismissible: false,
             contentPadding: const EdgeInsets.all(15),
             title: 'stop_simulation_title'.tr,
             middleText: 'stop_simulation_text'.tr,

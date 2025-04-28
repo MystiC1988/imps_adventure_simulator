@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:imps_adventure_simulator/presentation/utils/email_utils.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/buttons/custom_text_button.dart';
 import 'package:imps_adventure_simulator/presentation/widgets/containers/box_standard.dart';
 
@@ -142,11 +143,16 @@ class HelpBlock extends StatelessWidget {
         Text('help_text_5'.tr,
             style: const TextStyle(fontFamily: "poetsenone", fontSize: 14)),
         const SizedBox(height: 10),
-        const Text("impsimulator@omv88.dev",
-            style: TextStyle(
-                fontFamily: "poetsenone",
-                fontSize: 16,
-                color: Color.fromARGB(255, 128, 11, 0))),
+        GestureDetector(
+          onTap: () {
+            EmailUtils.sendEmail(subject: 'I need help');
+          },
+          child: const Text("impsimulator@omv88.dev",
+              style: TextStyle(
+                  fontFamily: "poetsenone",
+                  fontSize: 16,
+                  color: Color.fromARGB(255, 128, 11, 0))),
+        ),
         const SizedBox(height: 10),
         Text('help_text_6'.tr,
             style: const TextStyle(fontFamily: "poetsenone", fontSize: 14)),
