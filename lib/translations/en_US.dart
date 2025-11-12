@@ -1,6 +1,4 @@
 final Map<String, String> enUS = {
-  'app_name': "IMPS Simulator",
-  'action_settings': "Settings",
   'normal_dice': "Dices to use",
   'special_dice': "Fortune dice",
   'stars_number': "Stars",
@@ -12,7 +10,6 @@ final Map<String, String> enUS = {
   'parameters_label': "Simulation Parameters",
   'start_simulation': "Start Simulation",
   'stop_simulation': "Stop Simulation",
-  'simulation_stoped': "Simulation Stopped",
   'simulation_stop_text': "Do you want to cancel the simulation?",
   'simulation_stop_title': "Cancel Simulation",
   'information': "Information",
@@ -23,15 +20,11 @@ final Map<String, String> enUS = {
   'hint3':
       "With the projected outcomes you can decide more precisely how many extra dice to obtain with gems or cash.",
   'simulating_label': "Simulation in progress",
-  'min': "Min",
-  'max': "Max",
   'average': "Average",
   'probabilities': "Probabilities",
   'results': "Simulation Results",
   'simulations': "Simulations",
   'mushroom_level': "Level",
-  'simulating': "Simulating...",
-  'required_fields': "All fields are mandatory",
   'mushroom_field_validation':
       "The level of the Spore Lodge must be between 1 and 3",
   'mushroom_field_validation_error': "Spore Lodge level validation error",
@@ -46,12 +39,6 @@ final Map<String, String> enUS = {
       "Use a fortune die showing 5 whenever a fortune card is active to gain another die and leap 10 tiles.",
   'strategy_karma_out_hint':
       "Spend the extra fortune die to break out of the Fate Den.",
-  'strategy_not_in_19_help':
-      "No luck in 19: Never spend a fortune die to farm another when you stand on tile 19.",
-  'strategy_smart_lucky_card_help':
-      "Optimize fortune card: Use a fortune die showing 5 whenever a fortune card is active to gain another die and leap 10 tiles.",
-  'strategy_karma_out_help':
-      "Escape Fate Den: Spend the extra fortune die to break out of the Fate Den.",
   'strategy_active_hint':
       "All active strategies can be enabled or disabled in the settings.",
   'pass_strategy_save_dice_hint':
@@ -101,23 +88,9 @@ final Map<String, String> enUS = {
   'help_text_5': "Any questions or suggestions you can write to us at:",
   'help_text_6':
       "If you want to help us continue improving this application and craft new tools for the idle‑RPG community., you can do it here:",
-  'close_confirm_tile': "Exit Application",
-  'close_confirm_text': "Are you sure you want to exit de application?",
-  'yes': "yes",
-  'no': "No",
-  'of': "of",
-  'email': "hestingames@gmail.com",
-  'version': "Version 1.16",
   'resources': "Estimated Resources",
-  'paypal3': "I want to help!",
-  'paypal2':
-      "Due to Google policies, we cannot insert our PayPal link to receive donations. If you really want to support this project, send us an email and we will reply with the necessary information so that you can help us. Thank you",
   'resources_hint':
       "The resources obtained and the levels of the squares before the simulation are not taken in count.",
-  'help_subject': "Assistance Request",
-  'donate_subject': "Google Play Gift Card Donation",
-  'donate_paypal_subject': "I want to make a donation",
-  'email_chooser': "Choose an Email client:",
   'coffe_here': "Coffee here ☕ !",
   'buy_coffee': "Gift a coffee",
   'activeTarot': "Active omen card",
@@ -125,17 +98,8 @@ final Map<String, String> enUS = {
   'obtainedCards': "Total omen cards gained",
   'activeCardsHelp':
       "Active card: Allows you to specify if an omen card is active when the simulation runs.",
-  'paypal': "PayPal Donation",
-  'giftcard': "Google Play Gift Card",
   'giftcard_hint':
       "You can help me keep improving it—and build even more awesome ones—just by buying me a coffee ☕. Your support truly makes a difference!",
-  'shared_title': "*Try this amazing board event planner!*",
-  'shared_via': "Share in:",
-  'rate_title': "Do you like this app?",
-  'rate_body': "Please rate us on Google Play",
-  'rate_yes': "Yes, I want!",
-  'rate_late': "Maybe Later",
-  'rate_never': "No, thanks",
   'collaborate_title': "Collaborate 💪!",
   'collaborate':
       "If you're a developer or designer and would like to join this project (or help me with other cool ideas I have in mind!), shoot me a message! I'd love to collaborate with you and create awesome stuff together.",
@@ -149,4 +113,22 @@ final Map<String, String> enUS = {
   'cancel': "Cancel",
   'stop_simulation_title': "Stop Simulation",
   'stop_simulation_text': "Are you sure you want to stop the simulation?",
+  'about_this_app': "About This App",
+  'about_app_info':
+      '''This application has been developed by an enthusiastic programmer who belongs to the community of mobile game hobbyists. It is offered freely to the public and intended for entertainment and non-commercial use.
+
+Neither the developer nor this application is directly or indirectly associated with or endorsed by any video game company.
+
+The entire codebase of this app was written from scratch by the developer and is available as open source on GitHub under a permissive license.
+
+All images and resources used in the app are either:
+	•	Created entirely by the developer, or
+	•	Downloaded from Freepik under a free-use license, or
+	•	Generated with artificial intelligence tools when usage rights allow.
+
+Any game mechanics, event dynamics, names or scenarios simulated by the app have been modified and generalized to avoid any infringement of third-party rights. This app is a tool for simulation and estimation purposes and is not a replica, not part of, and not endorsed by any original game or publisher.
+
+Use the app at your own risk; while every effort has been made to ensure correctness and compatibility across devices, no warranty is provided. The developer shall not be held liable for any damage, loss or inconvenience arising from the use of this app.
+
+Many of the graphic resources used in this application have been downloaded free of charge from Freepik. We are grateful to Freepik and to the talented designers who provide free-use content, and we give full credit to them.''',
 };

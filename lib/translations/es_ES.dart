@@ -1,6 +1,4 @@
 final Map<String, String> esES = {
-  'app_name': "Simulador IMPS",
-  'action_settings': "Ajustes",
   'normal_dice': "Dados a usar",
   'special_dice': "Dados de la fortuna",
   'stars_number': "Estrellas",
@@ -12,7 +10,6 @@ final Map<String, String> esES = {
   'parameters_label': "Parámetros de Simulación",
   'start_simulation': "Iniciar Simulación",
   'stop_simulation': "Detener Simulación",
-  'simulation_stoped': "Simulación Detenida",
   'simulation_stop_text': "¿Deseas cancelar la simulación?",
   'simulation_stop_title': "Cancelar Simulación",
   'information': "Información",
@@ -23,15 +20,11 @@ final Map<String, String> esES = {
   'hint3':
       "Con los resultados proyectados podrás decidir con más precisión cuántos dados extra obtener con gemas o dinero.",
   'simulating_label': "Simulación en curso",
-  'min': "Mín",
-  'max': "Máx",
   'average': "Promedio",
   'probabilities': "Probabilidades",
   'results': "Resultados de la Simulación",
   'simulations': "Simulaciones",
   'mushroom_level': "Nivel",
-  'simulating': "Simulando...",
-  'required_fields': "Todos los campos son obligatorios",
   'mushroom_field_validation':
       "El nivel de la Cabaña de Esporas debe estar entre 1 y 3",
   'mushroom_field_validation_error': "Error validación Cabaña de Esporas",
@@ -46,12 +39,6 @@ final Map<String, String> esES = {
       "Usa un dado de la fortuna mostrando 5 cuando una carta esté activa para ganar otro dado y saltar 10 casillas.",
   'strategy_karma_out_hint':
       "Gasta el dado de la fortuna extra para salir de la Guarida del Destino.",
-  'strategy_not_in_19_help':
-      "Sin suerte en 19: Nunca gastes un dado de la fortuna para conseguir otro cuando estés en la casilla 19.",
-  'strategy_smart_lucky_card_help':
-      "Optimizar carta fortuna: Usa un dado de la fortuna mostrando 5 cuando una carta esté activa para ganar otro dado y saltar 10 casillas.",
-  'strategy_karma_out_help':
-      "Escapar Guarida Destino: Gasta el dado de la fortuna extra para salir de la Guarida del Destino.",
   'strategy_active_hint':
       "Todas las estrategias activas se pueden habilitar o deshabilitar en los ajustes.",
   'pass_strategy_save_dice_hint':
@@ -101,23 +88,9 @@ final Map<String, String> esES = {
   'help_text_5': "Cualquier pregunta o sugerencia puedes escribirnos a:",
   'help_text_6':
       "Si quieres ayudarnos a seguir mejorando esta aplicación y crear nuevas herramientas para la comunidad idle-RPG, puedes hacerlo aquí:",
-  'close_confirm_tile': "Salir de la Aplicación",
-  'close_confirm_text': "¿Estás seguro de que quieres salir de la aplicación?",
-  'yes': "Sí",
-  'no': "No",
-  'of': "de",
-  'email': "hestingames@gmail.com",
-  'version': "Versión 1.16",
   'resources': "Recursos Estimados",
-  'paypal3': "¡Quiero ayudar!",
-  'paypal2':
-      "Debido a las políticas de Google, no podemos insertar nuestro enlace de PayPal para recibir donaciones. Si realmente quieres apoyar este proyecto, envíanos un correo electrónico y te responderemos con la información necesaria. Gracias",
   'resources_hint':
       "Los recursos obtenidos y los niveles de las casillas antes de la simulación no se tienen en cuenta.",
-  'help_subject': "Solicitud de Asistencia",
-  'donate_subject': "Donación de Tarjeta Regalo Google Play",
-  'donate_paypal_subject': "Quiero hacer una donación",
-  'email_chooser': "Elige un cliente de correo:",
   'coffe_here': "¡Café aquí ☕ !",
   'buy_coffee': "Regalar un café",
   'activeTarot': "Carta presagio activa",
@@ -125,18 +98,8 @@ final Map<String, String> esES = {
   'obtainedCards': "Total cartas presagio ganadas",
   'activeCardsHelp':
       "Carta activa: Permite especificar si una carta presagio está activa al ejecutar la simulación.",
-  'paypal': "Donación por PayPal",
-  'giftcard': "Tarjeta Regalo Google Play",
   'giftcard_hint':
       "Puedes ayudarme a seguir mejorándolo y crear más herramientas comprándome un café ☕. ¡Tu apoyo realmente marca la diferencia!",
-  'shared_title':
-      "*¡Prueba este increíble planificador de eventos de tablero!*",
-  'shared_via': "Compartir en:",
-  'rate_title': "¿Te gusta esta app?",
-  'rate_body': "Por favor, califícanos en Google Play",
-  'rate_yes': "¡Sí, quiero!",
-  'rate_late': "Quizás más tarde",
-  'rate_never': "No, gracias",
   'collaborate_title': "¡Colabora 💪!",
   'collaborate':
       "Si eres desarrollador o diseñador y deseas unirte a este proyecto (¡o ayudarme con otras ideas geniales!), envíame un mensaje. Me encantaría colaborar contigo y crear cosas increíbles.",
@@ -151,4 +114,22 @@ final Map<String, String> esES = {
   'cancel': "Cancelar",
   'stop_simulation_title': "Detener Simulación",
   'stop_simulation_text': "¿Estás seguro de que quieres detener la simulación?",
+  'about_this_app': "Sobre esta aplicación",
+  'about_app_info':
+      '''Esta aplicación ha sido desarrollada por un programador entusiasta que pertenece a la comunidad de aficionados a los juegos móviles. Se ofrece libremente al público y está destinada al entretenimiento y uso no comercial.
+
+Ni el desarrollador ni esta aplicación están directa o indirectamente asociados ni respaldados por ninguna empresa de videojuegos.
+
+La totalidad del código de esta aplicación fue escrita desde cero por el desarrollador y está disponible como código abierto en GitHub bajo una licencia permisiva.
+
+Todas las imágenes y recursos utilizados en la aplicación son:
+	•	Creados completamente por el desarrollador, o
+	•	Descargados de Freepik bajo una licencia de uso gratuito, o
+	•	Generados con herramientas de inteligencia artificial cuando los derechos de uso lo permiten.
+
+Cualquier mecánica de juego, dinámicas de eventos, nombres o escenarios simulados por la aplicación han sido modificados y generalizados para evitar cualquier infracción de derechos de terceros. Esta aplicación es una herramienta de simulación y estimación y no es una réplica, no forma parte de, y no está respaldada por ningún juego original ni editor.
+
+Usa la aplicación bajo tu propio riesgo; aunque se ha hecho todo lo posible para garantizar la corrección y compatibilidad en diferentes dispositivos, no se proporciona garantía. El desarrollador no será responsable de ningún daño, pérdida o inconveniente que surja del uso de esta aplicación.
+
+Muchos de los recursos gráficos utilizados en esta aplicación han sido descargados sin costo de Freepik. Estamos agradecidos con Freepik y con los talentosos diseñadores que proporcionan contenido de uso gratuito, y les damos todo el crédito.''',
 };
