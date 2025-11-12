@@ -1,5 +1,5 @@
 # Uncomment this line to define a global platform for your project
-# platform :ios, '12.0'
+platform :ios, '14.0'
 
 # CocoaPods analytics sends network stats synchronously affecting flutter build latency.
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'
@@ -39,6 +39,28 @@ end
 
 post_install do |installer|
   installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'
+    end
     flutter_additional_ios_build_settings(target)
+  end
+  
+  # Parchear el archivo problemático de PurchasesHybridCommon
+  # Buscar el archivo recursivamente en los pods
+  Dir.glob(File.join(installer.sandbox.root, '**/StoreProduct+HybridAdditions.swift')).each do |file_path|
+    next unless File.exist?(file_path)
+
+    begin
+      text = File.read(file_path)
+      # Reemplazar SubscriptionPeriod con RevenueCat.SubscriptionPeriod donde no esté ya calificado
+      new_contents = text.gsub(/(?<!RevenueCat\.)SubscriptionPeriod/, 'RevenueCat.SubscriptionPeriod')
+
+      if text != new_contents
+        File.open(file_path, "w") { |file| file.puts new_contents }
+        puts "✅ Parcheado: #{file_path}"
+      end
+    rescue Errno::EACCES => e
+      puts "⚠️ No se pudo parchear #{file_path}: #{e.message}"
+    end
   end
 end

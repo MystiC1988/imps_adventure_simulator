@@ -1,14 +1,14 @@
 final Map<String, String> enUS = {
-  'app_name': "Imp's Adventure Simulator",
+  'app_name': "IMPS Simulator",
   'action_settings': "Settings",
   'normal_dice': "Dices to use",
-  'special_dice': "Lucky dices",
+  'special_dice': "Fortune dice",
   'stars_number': "Stars",
   'position': "Position",
-  'use_smart': "Lucky Dices Optimization",
+  'use_smart': "Fortune Dice Optimization",
   'use_no_speical_in_19': "No luck in 19",
-  'use_lucky_card': "Optimize lucky card",
-  'use_karma_out': "Save from Karma",
+  'use_lucky_card': "Optimize fortune card",
+  'use_karma_out': "Escape Fate Den",
   'parameters_label': "Simulation Parameters",
   'start_simulation': "Start Simulation",
   'stop_simulation': "Stop Simulation",
@@ -17,12 +17,11 @@ final Map<String, String> enUS = {
   'simulation_stop_title': "Cancel Simulation",
   'information': "Information",
   'hint1':
-      "Imp's Adventure Simulator will allow you to simulate the dice rolls to estimate your chances of achieving the different rewards.",
+      "This simulator lets you run dice‑roll models to estimate your odds in the board event.",
   'hint2':
-      "You must enter the number of normal dices you are planning to use, your amount of lucky dice, and your current position in the game (square number, from 1-20, 0 is starting position). The app will perform thousands of simulations to predict your expected results.",
+      "Enter how many regular dice you plan to spend, the amount of fortune dice you hold, and your current board tile (1-20, with 0 as the starting camp). The planner will run thousands of simulations to project your expected results.",
   'hint3':
-      "Based in the results provided you will be able to decide with more precision how much dices to buy with gems or money.",
-  'copyright': "HestinGames © 2020",
+      "With the projected outcomes you can decide more precisely how many extra dice to obtain with gems or cash.",
   'simulating_label': "Simulation in progress",
   'min': "Min",
   'max': "Max",
@@ -34,38 +33,38 @@ final Map<String, String> enUS = {
   'simulating': "Simulating...",
   'required_fields': "All fields are mandatory",
   'mushroom_field_validation':
-      "The level of the Mushroom Hut must be between 1 and 3",
-  'mushroom_field_validation_error': "Mushroom level validation error",
+      "The level of the Spore Lodge must be between 1 and 3",
+  'mushroom_field_validation_error': "Spore Lodge level validation error",
   'strategies': "Strategies",
   'active_strategies': "Active strategies",
   'pass_strategies': "Passive strategies",
   'optimize_lucky_dices_hint':
-      "When you have only one Lucky Dice it will be used to get another one in the next round",
+      "When you only have one fortune die it will be used to earn an extra one on the next round",
   'strategy_not_in_19_hint':
-      "Not use the lucky die to get another lucky die when you are in box 19.",
+      "Never spend a fortune die to farm another when you stand on tile 19.",
   'strategy_smart_lucky_card_hint':
-      "Use the lucky dice (with the number 5) if you have a Lucky Card active to get another lucky die and advance 10 squares.",
+      "Use a fortune die showing 5 whenever a fortune card is active to gain another die and leap 10 tiles.",
   'strategy_karma_out_hint':
-      "Use the extra lucky die to get out of the Karma house.",
+      "Spend the extra fortune die to break out of the Fate Den.",
   'strategy_not_in_19_help':
-      "No luck in 19: Not use the lucky die to get another lucky die when you are in box 19.",
+      "No luck in 19: Never spend a fortune die to farm another when you stand on tile 19.",
   'strategy_smart_lucky_card_help':
-      "Optimize lucky card: Use the lucky dice (with the number 5) if you have a Lucky Card active to get another lucky die and advance 10 squares.",
+      "Optimize fortune card: Use a fortune die showing 5 whenever a fortune card is active to gain another die and leap 10 tiles.",
   'strategy_karma_out_help':
-      "Save from Karma: Use the extra lucky die to get out of the Karma house.",
+      "Escape Fate Den: Spend the extra fortune die to break out of the Fate Den.",
   'strategy_active_hint':
       "All active strategies can be enabled or disabled in the settings.",
   'pass_strategy_save_dice_hint':
-      "When you only have one dice left and you are one or two stars away from getting the next reward, it will save it to assure the two stars from it.",
+      "When only a single die remains and you are one or two constellations short of the next reward, it will be saved to secure that payout.",
   'pass_strategy_end_get_dices_hint':
-      "When you don't have more normal dice and you still have lucky dice, they will try to optimize to obtain more dice. If not possible, number 6 will be used.",
+      "When regular dice run out but fortune dice remain, they will be optimized to fetch more dice. If that fails, a value of 6 will be rolled.",
   'position_validation': "Position must be between 0 and 20",
   'position_validation_error': "Position validation error",
   'help': "Help",
   'donate': "Donations",
   'donate_text1': "Any help is good!",
   'donate_text2':
-      "Hey there! I'm a passionate Idle Heroes player and developer who created this app to help you rock the event. If you enjoy my work and want me to keep improving this app (and build more awesome tools!), you can support me in several ways. Your support truly makes a difference! 😊",
+      "Hey there! I'm a passionate idle fantasy board fan and developer who created this app to help you rock the event. If you enjoy my work and want me to keep improving this app (and build more awesome tools!), you can support me in several ways. Your support truly makes a difference! 😊",
   'parameters': "Parameters:",
   'save': "Save",
   'configs': "Settings",
@@ -81,27 +80,27 @@ final Map<String, String> enUS = {
       "Please keep in mind that more number of active strategies, the more demanding the simulation process will be for your device.",
   'board_positions': "Board Positions:",
   'help_text_1':
-      "Imp's Adventure Simulator is a simulator for the Imp's Adventure event in Idle Heroes game. Its objective is to calculate as accurately as possible what are the possibilities of obtaining the different rewards offered from the parameters provided by you.",
+      "This tool models a board‑event scenario from a popular idle RPG.",
   'help_parameters_1':
-      "Square number on the board where your Imp is currently located.",
-  'help_parameters_2': "Number of stars you have earned so far.",
+      "Tile number on the board where your impish explorer currently stands.",
+  'help_parameters_2': "Number of constellations you have earned so far.",
   'help_parameters_3': "Number of normal dice you plan to use.",
-  'help_parameters_4': "Amount of lucky dice you have.",
+  'help_parameters_4': "Amount of fortune dice you have.",
   'help_parameters_5':
-      "Current level of square number 4, where the first Mushroom Hut is.",
+      "Current level of tile number 4, where the first Spore Lodge sits.",
   'help_parameters_7':
-      "Current level of square number 11, where the second Mushroom Hut is.",
+      "Current level of tile number 11, where the second Spore Lodge sits.",
   'help_parameters_8':
-      "Current level of square number 18, where the third Mushroom Hut is.",
+      "Current level of tile number 18, where the third Spore Lodge sits.",
   'help_parameters_6':
-      "Lucky Dices Optimization: This option applies the following strategy: When you have a single lucky dice, this dice will only be used to fall back into Lucky Hut (square number 20) and thus obtain a new lucky dice. This guarantees that every turn on the board you will have at least one \"extra\" roll.",
+      "Fortune Dice Optimization: When you hold a single fortune die, it is spent solely to return to the Fortune Lodge (tile 20) and earn another die, ensuring at least one \"extra\" roll each lap.",
   'help_text_3':
-      "In Settings you can specify the number of simulations you want to perform. Keep in mind that the more simulations the more demanding it will be for your mobile phone.",
+      "In Settings you can define how many simulations to run. The more simulations, the heavier the demand on your device.",
   'help_text_4':
-      "This application was developed for free for the Idle Heroes community. Many of the graphic resources and terms used are property of DHGames and all rights are reserved to them.",
+      "This application is independently developed and is not affiliated with any game publisher.",
   'help_text_5': "Any questions or suggestions you can write to us at:",
   'help_text_6':
-      "If you want to help us to continue improving this application and to be able to create new tools for the Idle Heroes community, you can do it here:",
+      "If you want to help us continue improving this application and craft new tools for the idle‑RPG community., you can do it here:",
   'close_confirm_tile': "Exit Application",
   'close_confirm_text': "Are you sure you want to exit de application?",
   'yes': "yes",
@@ -121,17 +120,16 @@ final Map<String, String> enUS = {
   'email_chooser': "Choose an Email client:",
   'coffe_here': "Coffee here ☕ !",
   'buy_coffee': "Gift a coffee",
-  'activeTarot': "Active tarot card",
-  'noActiveTarot': "No active card",
-  'obtainedCards': "Total obtained cards",
+  'activeTarot': "Active omen card",
+  'noActiveTarot': "No omen card active",
+  'obtainedCards': "Total omen cards gained",
   'activeCardsHelp':
-      "Active card: Allows you to specify if you have an active tarot card at the time of the simulation.",
+      "Active card: Allows you to specify if an omen card is active when the simulation runs.",
   'paypal': "PayPal Donation",
   'giftcard': "Google Play Gift Card",
   'giftcard_hint':
       "You can help me keep improving it—and build even more awesome ones—just by buying me a coffee ☕. Your support truly makes a difference!",
-  'shared_title':
-      "*Try this amazing simulator for Imp's Adventure Idle Heroes event.*",
+  'shared_title': "*Try this amazing board event planner!*",
   'shared_via': "Share in:",
   'rate_title': "Do you like this app?",
   'rate_body': "Please rate us on Google Play",
