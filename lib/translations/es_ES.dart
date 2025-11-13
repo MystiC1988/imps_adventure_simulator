@@ -83,9 +83,6 @@ final Map<String, String> esES = {
       "Optimización Dados de Fortuna: Cuando tienes un solo dado, se gasta para volver a la Posada (casilla 20) y ganar otro, asegurando un tiro extra en cada vuelta.",
   'help_text_3':
       "En Ajustes puedes definir cuántas simulaciones ejecutar. Cuantas más simulaciones, mayor será la exigencia en tu dispositivo.",
-  'help_text_4':
-      "Esta aplicación ha sido desarrollada de forma independiente y no está afiliada a ningún editor de juegos.",
-  'help_text_5': "Cualquier pregunta o sugerencia puedes escribirnos a:",
   'help_text_6':
       "Si quieres ayudarnos a seguir mejorando esta aplicación y crear nuevas herramientas para la comunidad idle-RPG, puedes hacerlo aquí:",
   'resources': "Recursos Estimados",
@@ -114,6 +111,34 @@ final Map<String, String> esES = {
   'cancel': "Cancelar",
   'stop_simulation_title': "Detener Simulación",
   'stop_simulation_text': "¿Estás seguro de que quieres detener la simulación?",
+  // Nombres y descripciones de cartas
+  'card_destiny_beacon_name': "Faro del Destino",
+  'card_destiny_beacon_desc':
+      "Guía a aventureros hacia resultados favorables y oportunidades adicionales",
+  'card_vigor_essence_name': "Esencia de Vigor",
+  'card_vigor_essence_desc':
+      "Infunde a los héroes con resistencia renovada y resiliencia para el viaje",
+  'card_ethereal_veil_name': "Velo Etéreo",
+  'card_ethereal_veil_desc':
+      "Oculta patrones de movimiento y protege de peligros inmediatos",
+  'card_strength_rune_name': "Runa de Fuerza",
+  'card_strength_rune_desc':
+      "Amplifica el valor en combate y la efectividad táctica en encuentros",
+  'card_renewal_token_name': "Ficha de Renovación",
+  'card_renewal_token_desc':
+      "Restaura a los grupos derrotados a condición óptima instantáneamente",
+  'card_deception_token_name': "Ficha de Engaño",
+  'card_deception_token_desc':
+      "Confunde a los enemigos y crea ventajas estratégicas inesperadas",
+  'card_echo_mirror_name': "Espejo de Eco",
+  'card_echo_mirror_desc':
+      "Imita acciones exitosas de compañeros y maximiza recompensas obtenidas",
+  'card_growth_catalyst_name': "Catalizador de Crecimiento",
+  'card_growth_catalyst_desc':
+      "Acelera la progresión en el tablero y multiplica los rendimientos de recursos",
+  'card_hex_curse_name': "Maldición de Hex",
+  'card_hex_curse_desc':
+      "Interrumpe planes enemigos y causa obstáculos inesperados para ellos",
   'about_this_app': "Sobre esta aplicación",
   'about_app_info':
       '''Esta aplicación ha sido desarrollada por un programador entusiasta que pertenece a la comunidad de aficionados a los juegos móviles. Se ofrece libremente al público y está destinada al entretenimiento y uso no comercial.

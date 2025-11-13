@@ -35,12 +35,15 @@ class TarotCard extends StatelessWidget {
             const SizedBox(
               height: 2,
             ),
-            Text(description,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                    fontFamily: 'poetsenone',
-                    fontSize: 8,
-                    color: Color.fromARGB(255, 90, 43, 5))),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8),
+              child: Text(description,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                      fontFamily: 'poetsenone',
+                      fontSize: 8,
+                      color: Color.fromARGB(255, 90, 43, 5))),
+            ),
           ],
         ));
   }

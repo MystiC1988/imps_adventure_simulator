@@ -83,9 +83,6 @@ final Map<String, String> enUS = {
       "Fortune Dice Optimization: When you hold a single fortune die, it is spent solely to return to the Fortune Lodge (tile 20) and earn another die, ensuring at least one \"extra\" roll each lap.",
   'help_text_3':
       "In Settings you can define how many simulations to run. The more simulations, the heavier the demand on your device.",
-  'help_text_4':
-      "This application is independently developed and is not affiliated with any game publisher.",
-  'help_text_5': "Any questions or suggestions you can write to us at:",
   'help_text_6':
       "If you want to help us continue improving this application and craft new tools for the idle‑RPG community., you can do it here:",
   'resources': "Estimated Resources",
@@ -113,6 +110,34 @@ final Map<String, String> enUS = {
   'cancel': "Cancel",
   'stop_simulation_title': "Stop Simulation",
   'stop_simulation_text': "Are you sure you want to stop the simulation?",
+  // Card Names and Descriptions
+  'card_destiny_beacon_name': "Destiny Beacon",
+  'card_destiny_beacon_desc':
+      "Guides adventurers toward favorable outcomes and extra opportunities ahead",
+  'card_vigor_essence_name': "Vigor Essence",
+  'card_vigor_essence_desc':
+      "Infuses heroes with renewed stamina and resilience for the journey",
+  'card_ethereal_veil_name': "Ethereal Veil",
+  'card_ethereal_veil_desc':
+      "Conceals movement patterns and shields from immediate perils gracefully",
+  'card_strength_rune_name': "Strength Rune",
+  'card_strength_rune_desc':
+      "Amplifies combat prowess and tactical effectiveness in encounters",
+  'card_renewal_token_name': "Renewal Token",
+  'card_renewal_token_desc':
+      "Restores defeated parties to peak condition instantly and completely",
+  'card_deception_token_name': "Deception Token",
+  'card_deception_token_desc':
+      "Confuses opponents and creates unexpected strategic advantages now",
+  'card_echo_mirror_name': "Echo Mirror",
+  'card_echo_mirror_desc':
+      "Mimics successful actions of companions and maximizes rewards gained",
+  'card_growth_catalyst_name': "Growth Catalyst",
+  'card_growth_catalyst_desc':
+      "Accelerates progression across the board and multiplies resource yields",
+  'card_hex_curse_name': "Hex Curse",
+  'card_hex_curse_desc':
+      "Disrupts enemy plans and causes unexpected obstacles for them",
   'about_this_app': "About This App",
   'about_app_info':
       '''This application has been developed by an enthusiastic programmer who belongs to the community of mobile game hobbyists. It is offered freely to the public and intended for entertainment and non-commercial use.
@@ -130,5 +155,7 @@ Any game mechanics, event dynamics, names or scenarios simulated by the app have
 
 Use the app at your own risk; while every effort has been made to ensure correctness and compatibility across devices, no warranty is provided. The developer shall not be held liable for any damage, loss or inconvenience arising from the use of this app.
 
-Many of the graphic resources used in this application have been downloaded free of charge from Freepik. We are grateful to Freepik and to the talented designers who provide free-use content, and we give full credit to them.''',
+Many of the graphic resources used in this application have been downloaded free of charge from Freepik. We are grateful to Freepik and to the talented designers who provide free-use content, and we give full credit to them.
+
+Any questions or suggestions you can write to us at:''',
 };

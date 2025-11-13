@@ -754,11 +754,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_energy_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Energy Card',
+                      'card_vigor_essence_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -771,11 +771,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_cloud_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Cloud Card',
+                      'card_ethereal_veil_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -788,11 +788,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_lucky_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Lucky Card',
+                      'card_destiny_beacon_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -805,11 +805,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_trick_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Trick Card',
+                      'card_deception_token_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -822,11 +822,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_copycat_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Copycat Card',
+                      'card_echo_mirror_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -839,11 +839,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_blight_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Blight Card',
+                      'card_hex_curse_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -856,11 +856,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_mushroom_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Mushroom Card',
+                      'card_growth_catalyst_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -873,11 +873,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_rebirth_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Rebirth Card',
+                      'card_renewal_token_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],
@@ -890,11 +890,11 @@ class _SimulationParametersBlockState extends State<SimulationParametersBlock> {
                   Image.asset('assets/images/cards/card_power_icon.png',
                       width: 35, height: 35),
                   const SizedBox(width: 8),
-                  const Flexible(
+                  Flexible(
                     child: Text(
-                      'Power Card',
+                      'card_strength_rune_name'.tr,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(fontSize: 16),
+                      style: const TextStyle(fontSize: 16),
                     ),
                   ),
                 ],

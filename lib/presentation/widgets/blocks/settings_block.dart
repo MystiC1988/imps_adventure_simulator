@@ -169,7 +169,7 @@ class _SettingsBlockState extends State<SettingsBlock> {
                 ),
                 SwitchOptionRow(
                   text: 'use_karma_out'.tr,
-                  hint: 'strategy_karma_out_help'.tr,
+                  hint: 'strategy_karma_out_hint'.tr,
                   value: _useSafeForKarmaStrategy,
                   onChanged: (value) {
                     setState(() {

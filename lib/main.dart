@@ -45,7 +45,7 @@ class ImpsSimulatorApp extends StatelessWidget {
       locale: Get.deviceLocale,
       fallbackLocale: const Locale('en', 'US'),
       defaultTransition: Transition.fadeIn,
-      title: 'Imps Adventure Simulator',
+      title: 'Imps Simulator',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,

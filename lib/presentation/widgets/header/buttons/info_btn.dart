@@ -15,6 +15,6 @@ class InfoBtn extends StatelessWidget {
         },
         normalImage: const AssetImage('assets/images/info_normal.png'),
         pressedImage: const AssetImage('assets/images/info_pressed.png'),
-        disabledImage: const AssetImage('assets/images/info_normal.png'));
+        disabledImage: const AssetImage('assets/images/info_disabled.png'));
   }
 }
