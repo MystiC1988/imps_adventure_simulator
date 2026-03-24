@@ -1,19 +1,19 @@
 PODS:
   - Flutter (1.0.0)
-  - purchases_flutter (6.30.2):
+  - purchases_flutter (9.12.0):
     - Flutter
-    - PurchasesHybridCommon (= 11.1.0)
-  - purchases_ui_flutter (6.30.2):
+    - PurchasesHybridCommon (= 17.36.0)
+  - purchases_ui_flutter (9.12.0):
     - Flutter
-    - PurchasesHybridCommonUI (= 11.1.0)
-  - PurchasesHybridCommon (11.1.0):
-    - RevenueCat (= 4.43.2)
-  - PurchasesHybridCommonUI (11.1.0):
-    - PurchasesHybridCommon (= 11.1.0)
-    - RevenueCatUI (= 4.43.2)
-  - RevenueCat (4.43.2)
-  - RevenueCatUI (4.43.2):
-    - RevenueCat (= 4.43.2)
+    - PurchasesHybridCommonUI (= 17.36.0)
+  - PurchasesHybridCommon (17.36.0):
+    - RevenueCat (= 5.58.0)
+  - PurchasesHybridCommonUI (17.36.0):
+    - PurchasesHybridCommon (= 17.36.0)
+    - RevenueCatUI (= 5.58.0)
+  - RevenueCat (5.58.0)
+  - RevenueCatUI (5.58.0):
+    - RevenueCat (= 5.58.0)
   - rive_common (0.0.1):
     - Flutter
   - shared_preferences_foundation (0.0.1):
@@ -52,17 +52,17 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/url_launcher_ios/ios"
 
 SPEC CHECKSUMS:
-  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
-  purchases_flutter: 9d73ec69e46d4c4e014d4b40c2d9fa60a21b8745
-  purchases_ui_flutter: 9fe45128019ded5a9ed5c3a3587a95cd1e249ef8
-  PurchasesHybridCommon: 4022d5944cb30ec44ba5159e42aa161fe0e30175
-  PurchasesHybridCommonUI: fb80871b28d3d21ae2d0a2102e228331931e6856
-  RevenueCat: 3d934653b7e8b09af88fd47e9e84cfaf5d0a89ba
-  RevenueCatUI: 1417f375baf005eaf3afa8bc99724f567abfd6da
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  purchases_flutter: 9d559f16095fbcdb7b4def4cbc60e4a9fbd0ee1b
+  purchases_ui_flutter: 6a4b9ea69e26bf7b85ae40691d931684b1cd186d
+  PurchasesHybridCommon: 4767776bf65153d7a43f284439e7560c42d0c80a
+  PurchasesHybridCommonUI: c2af36a73327e7b2371b1bcba024372864476020
+  RevenueCat: 88bb4229115b2badcce0e5a97f3dd8cc952b38c8
+  RevenueCatUI: 127bebf87cab78e245b36eaca04e371d4f120ca3
   rive_common: dd421daaf9ae69f0125aa761dd96abd278399952
-  shared_preferences_foundation: 9e1978ff2562383bd5676f64ec4e9aa8fa06a6f7
-  url_launcher_ios: 694010445543906933d732453a59da0a173ae33d
+  shared_preferences_foundation: 7036424c3d8ec98dfe75ff1667cb0cd531ec82bb
+  url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
 
-PODFILE CHECKSUM: 7180d73d2497259591d5576859a74dcf56c80e2b
+PODFILE CHECKSUM: 837b47afe1c331cfe5593cf148a274a99524a978
 
 COCOAPODS: 1.16.2

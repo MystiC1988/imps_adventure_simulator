@@ -28,13 +28,13 @@ class SplashScreen extends StatelessWidget {
           width: double.infinity,
           height: double.infinity,
           color: const Color(0xFF301410),
-          child: const Column(
+          child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              SizedBox(height: 20),
+              const SizedBox(height: 20),
               Padding(
-                padding: EdgeInsets.symmetric(horizontal: 40),
+                padding: const EdgeInsets.symmetric(horizontal: 40),
                 child: SizedBox(
                   height: 200,
                   child: SizedBox(

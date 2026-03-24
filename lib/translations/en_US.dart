@@ -5,8 +5,8 @@ final Map<String, String> enUS = {
   'position': "Position",
   'use_smart': "Fortune Dice Optimization",
   'use_no_speical_in_19': "No luck in 19",
-  'use_lucky_card': "Optimize fortune card",
-  'use_karma_out': "Escape Fate Den",
+  'use_lucky_card': "Optimize omen card",
+  'use_karma_out': "Escape Desolate Ground",
   'parameters_label': "Simulation Parameters",
   'start_simulation': "Start Simulation",
   'stop_simulation': "Stop Simulation",
@@ -36,9 +36,9 @@ final Map<String, String> enUS = {
   'strategy_not_in_19_hint':
       "Never spend a fortune die to farm another when you stand on tile 19.",
   'strategy_smart_lucky_card_hint':
-      "Use a fortune die showing 5 whenever a fortune card is active to gain another die and leap 10 tiles.",
+      "Use a fortune die showing 5 whenever an omen card is active to gain another die and leap 10 tiles.",
   'strategy_karma_out_hint':
-      "Spend the extra fortune die to break out of the Fate Den.",
+      "Spend the extra fortune die to break out of the Desolate Ground.",
   'strategy_active_hint':
       "All active strategies can be enabled or disabled in the settings.",
   'pass_strategy_save_dice_hint':
@@ -61,6 +61,10 @@ final Map<String, String> enUS = {
       "1,000,000 simulations can be very aggressive to your phone, be careful.",
   'config_text':
       "You can configure the amount of simulations to perform. Please keep in mind that the more simulations the more demanding it will be for your mobile phone.",
+  'strategy_smart_lucky_card_help':
+      "Optimize omen card: Use a fortune die showing 5 whenever an omen card is active to gain another die and leap 10 tiles.",
+  'strategy_karma_out_help':
+      "Escape Desolate Ground: Spend the extra fortune die to break out of the Desolate Ground.",
   'config_text_strategy':
       "You can activate or deactivate the strategies to be used in the simulation, keep in mind that each strategy can be positive or negative depending on the situation.",
   'config_text_strategy_2':
@@ -84,7 +88,7 @@ final Map<String, String> enUS = {
   'help_text_3':
       "In Settings you can define how many simulations to run. The more simulations, the heavier the demand on your device.",
   'help_text_6':
-      "If you want to help us continue improving this application and craft new tools for the idle‑RPG community., you can do it here:",
+      "If you want to help us continue improving this application and craft new tools for the idle‑RPG community, you can do it here:",
   'resources': "Estimated Resources",
   'resources_hint':
       "The resources obtained and the levels of the squares before the simulation are not taken in count.",

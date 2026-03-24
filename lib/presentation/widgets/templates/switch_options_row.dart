@@ -36,7 +36,7 @@ class SwitchOptionRow extends StatelessWidget {
         ),
         Switch(
             value: value,
-            activeColor: const Color.fromARGB(255, 190, 82, 0),
+            // activeColor: const Color.fromARGB(255, 190, 82, 0),
             thumbColor:
                 WidgetStateProperty.all(const Color.fromARGB(255, 166, 36, 0)),
             onChanged: onChanged),

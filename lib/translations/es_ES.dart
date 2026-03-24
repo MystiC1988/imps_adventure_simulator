@@ -5,8 +5,8 @@ final Map<String, String> esES = {
   'position': "Posición",
   'use_smart': "Optimización Dados de Fortuna",
   'use_no_speical_in_19': "Sin suerte en 19",
-  'use_lucky_card': "Optimizar carta fortuna",
-  'use_karma_out': "Escapar Guarida Destino",
+  'use_lucky_card': "Optimizar carta presagio",
+  'use_karma_out': "Escapar Tierra Desolada",
   'parameters_label': "Parámetros de Simulación",
   'start_simulation': "Iniciar Simulación",
   'stop_simulation': "Detener Simulación",
@@ -33,12 +33,16 @@ final Map<String, String> esES = {
   'pass_strategies': "Estrategias pasivas",
   'optimize_lucky_dices_hint':
       "Cuando solo te quede un dado de la fortuna, se usará para ganar uno extra en la siguiente ronda.",
+  'strategy_smart_lucky_card_help':
+      "Optimizar carta presagio: Usa un dado de la fortuna mostrando 5 cuando una carta presagio está activa para ganar otro dado y saltar 10 casillas.",
+  'strategy_karma_out_help':
+      "Escapar Tierra Desolada: Gasta el dado de la fortuna extra para salir de la Tierra Desolada.",
   'strategy_not_in_19_hint':
       "Nunca gastes un dado de la fortuna para conseguir otro cuando estés en la casilla 19.",
   'strategy_smart_lucky_card_hint':
-      "Usa un dado de la fortuna mostrando 5 cuando una carta esté activa para ganar otro dado y saltar 10 casillas.",
+      "Usa un dado de la fortuna mostrando 5 cuando una carta presagio está activa para ganar otro dado y saltar 10 casillas.",
   'strategy_karma_out_hint':
-      "Gasta el dado de la fortuna extra para salir de la Guarida del Destino.",
+      "Gasta el dado de la fortuna extra para salir de la Tierra Desolada.",
   'strategy_active_hint':
       "Todas las estrategias activas se pueden habilitar o deshabilitar en los ajustes.",
   'pass_strategy_save_dice_hint':

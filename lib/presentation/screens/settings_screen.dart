@@ -8,10 +8,10 @@ class SettingsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MainApp(
+    return MainApp(
       child: Column(
         children: [
-          SettingsBlock(),
+          const SettingsBlock(),
           const SizedBox(height: 10),
           const FooterBlock(),
         ],
