@@ -28,7 +28,8 @@ class HintDialog extends StatelessWidget {
           borderRadius: BorderRadius.circular(10),
           boxShadow: [
             BoxShadow(
-              color: const Color.fromARGB(255, 255, 221, 169).withValues(alpha: 0.5),
+              color: const Color.fromARGB(255, 255, 221, 169)
+                  .withValues(alpha: 0.5),
               spreadRadius: 5,
               blurRadius: 15,
             ),
